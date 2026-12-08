@@ -1,0 +1,35 @@
+{
+  "name": "zugou-mv",
+  "version": "1.0.0",
+  "description": "Remotion Layered Paper-cut MV for Zugou",
+  "scripts": {
+    "dev": "concurrently \"tsx watch server/index.ts\" \"vite\"",
+    "studio": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render ZugouMV out/zugou-mv.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.549",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "lucide-react": "^1.89.0",
+    "multer": "^2.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.0",
+    "vite": "^6.4.6"
+  }
+}
